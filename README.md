@@ -1,4 +1,4 @@
-# CMPINF-0010-Final-Project Group 20 - Driveability
+# CMPINF-0010-Final-Project Group 20 - Driver's Ed - Driveability
 Github Repository: https://github.com/jrh315/CMPINF-0010-Final-Project
 
 ## Dataset Links and Descriptions
