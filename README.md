@@ -3,6 +3,9 @@ Github Repository: https://github.com/jrh315/CMPINF-0010-Final-Project
 
 ## Dataset Links and Descriptions
 
+### Repository Summary
+This repository analyzes 4 datasets containing Police Crash Reports, Roadwork Reports, Construction Requests, and Injury Data to determine which neighborhood within Pittsburgh is the best by the metric of Driveability. 
+
 ### Sriram's Dataset
 Pitt email: sas547@pitt.edu  
 Dataset 1: https://data.wprdc.org/dataset/allegheny-county-crash-data  
