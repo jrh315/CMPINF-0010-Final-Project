@@ -1,7 +1,10 @@
-# CMPINF-0010-Final-Project Group 20 - Driveability
+# CMPINF-0010-Final-Project Group 20 - Driver's Ed - Driveability
 Github Repository: https://github.com/jrh315/CMPINF-0010-Final-Project
 
 ## Dataset Links and Descriptions
+
+### Repository Summary
+This repository analyzes 4 datasets containing Police Crash Reports, Roadwork Reports, Construction Requests, and Injury Data to determine which neighborhood within Pittsburgh is the best by the metric of Driveability. 
 
 ### Sriram's Dataset
 Pitt email: sas547@pitt.edu  
